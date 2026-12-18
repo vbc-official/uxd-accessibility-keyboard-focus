@@ -1,0 +1,17 @@
+{
+  "name": "uxd-accessibility-keyboard-focus",
+  "displayName": "Keyboard Navigation, Focus Rings, Skip Links, and ARIA Patterns (Điều hướng bàn phím, vòng Focus, Skip Links và mẫu chuẩn WAI-ARIA)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-accessibility-keyboard-focus",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Keyboard Navigation, Focus Rings, Skip Links, and ARIA Patterns | Điều hướng bàn phím, vòng Focus, Skip Links và mẫu chuẩn WAI-ARIA - Đặc tả đầy đủ khả năng thao tác bằng bàn phím",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-accessibility-keyboard-focus (Điều hướng bàn phím, vòng Focus, Skip Links và mẫu chuẩn WAI-ARIA) to my current task",
+    "Validate inputs and checklist for uxd-accessibility-keyboard-focus"
+  ]
+}
